@@ -109,7 +109,7 @@ Further voice samples, quarterly/weekly goal cascades, and retros are added post
 - "show my goal cascade"
 - "what are all my priorities right now"
 
-**Reads:** `scan(type=["goal-horizon"], where={"module": "personal-os"}, fields=["horizon", "period", "items", "updated"])` — frontmatter-only; skips the history in each file's body. Only add `include_body=true` if the user asks for history context alongside the current items.
+**Reads:** `scan(type=["goal-horizon"], module="personal-os", fields=["horizon", "period", "items", "updated"])` — frontmatter-only; skips the history in each file's body. Only add `include_body=true` if the user asks for history context alongside the current items.
 
 **Writes:** —
 
